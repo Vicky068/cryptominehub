@@ -1,0 +1,471 @@
+================================================================================
+  CRYPTOMINEHUB — DEPLOYMENT & HANDOFF GUIDE
+================================================================================
+
+This document explains how to run, build, and deploy the CryptoMineHub website.
+Give this file to anyone taking over the project.
+
+Live site (production): https://cryptominehub.in
+
+--------------------------------------------------------------------------------
+1. PROJECT OVERVIEW
+--------------------------------------------------------------------------------
+
+CryptoMineHub is a Next.js 15 e-commerce / marketing website for ASIC miners,
+mining services, guides, and admin tools.
+
+Tech stack:
+  - Framework   : Next.js 15 (App Router) + React 19 + TypeScript
+  - Styling     : Tailwind CSS
+  - Database    : MySQL (MariaDB) via Prisma ORM
+  - Auth        : NextAuth v5 (email/password + optional Google OAuth)
+  - Hosting     : Hostinger Node.js app (production)
+  - Local dev   : XAMPP MySQL on port 3307
+
+Key folders:
+  src/app/          → Pages and API routes
+  src/features/     → Page UI components
+  src/application/  → Server-side business logic
+  prisma/           → Database schema
+  data/             → JSON product/catalog data for import scripts
+  public/           → Static assets and upload folders
+  scripts/          → Build, start, and database helper scripts
+
+More detail:
+  docs/DATABASE.md      → Database setup (local + production)
+  docs/ARCHITECTURE.md  → Code structure
+  .env.example          → Local environment template
+  .env.production.example → Production environment template
+
+--------------------------------------------------------------------------------
+2. REQUIREMENTS
+--------------------------------------------------------------------------------
+
+  - Node.js 20 or higher (see package.json "engines")
+  - npm (comes with Node.js)
+  - MySQL database (XAMPP locally, Hostinger MySQL in production)
+  - Hostinger account with Node.js hosting enabled (for production)
+
+--------------------------------------------------------------------------------
+3. FIRST-TIME LOCAL SETUP (DEVELOPMENT)
+--------------------------------------------------------------------------------
+
+Step 1 — Install dependencies
+  npm install
+
+Step 2 — Create environment file
+  Copy .env.example to .env
+  Copy .env.local.example to .env.local (optional)
+
+  Local database defaults (XAMPP):
+    DB_HOST=127.0.0.1
+    DB_PORT=3307
+    DB_USER=root
+    DB_PASSWORD=
+    DB_NAME=cryptominehub
+
+Step 3 — Start XAMPP
+  - Open XAMPP Control Panel
+  - Start MySQL (port 3307 if 3306 is already in use)
+  - Start Apache (for phpMyAdmin)
+
+Step 4 — Create the database
+  Open http://localhost/phpmyadmin
+  Create database: cryptominehub
+  Collation: utf8mb4_unicode_ci
+
+Step 5 — Create tables and load data
+  npm run db:push
+  npm run db:seed
+  npm run db:import-products
+  npm run db:import-parts
+  npm run db:import-solutions
+
+  Or run everything in one command:
+  npm run db:setup
+
+Step 6 — Verify database connection
+  npm run db:check
+
+Step 7 — Start development server
+  npm run dev
+
+  Open http://localhost:3000
+
+Default admin login (after db:seed):
+  Email   : admin@cryptominehub.com
+  Password: ChangeMe123!
+  Login URL: /login
+
+To create or reset an admin account:
+  npm run create-admin
+
+  Or with custom credentials:
+  SEED_ADMIN_EMAIL=you@example.com SEED_ADMIN_PASSWORD=YourSecurePass npm run create-admin
+
+--------------------------------------------------------------------------------
+4. PRODUCTION DEPLOYMENT (HOSTINGER)
+--------------------------------------------------------------------------------
+
+This project is configured for Hostinger Node.js hosting.
+Build and start commands are custom scripts in the scripts/ folder.
+
+--- 4A. HOSTINGER NODE.JS APP SETTINGS ---
+
+In hPanel → Websites → Manage → Node.js (or Deployments):
+
+  Node version  : 20 or higher
+  Build command : npm run build
+  Start command : npm run start
+  Root directory: project root (where package.json lives)
+
+What the scripts do:
+  npm run build  → runs scripts/build-hostinger.mjs
+                   - Builds DATABASE_URL from DB_* variables
+                   - Runs prisma generate
+                   - Runs next build
+
+  npm run start  → runs scripts/start-hostinger.mjs
+                   - Checks .next/BUILD_ID exists
+                   - Starts Next.js on PORT (Hostinger sets this automatically)
+                   - Binds to 0.0.0.0
+
+--- 4B. CREATE MYSQL DATABASE ON HOSTINGER ---
+
+In hPanel → Websites → Manage → Databases → MySQL Databases:
+
+  1. Create a new database (e.g. u123456789_cryptominehub)
+  2. Create a MySQL user
+  3. Assign the user to the database with full privileges
+  4. Save these values:
+       - DB_HOST     (usually "localhost" when app runs on Hostinger server)
+       - DB_PORT     (usually 3306)
+       - DB_USER
+       - DB_PASSWORD
+       - DB_NAME
+
+--- 4C. ENVIRONMENT VARIABLES (HOSTINGER PANEL) ---
+
+Set these in hPanel → your Node.js app → Environment Variables.
+Do NOT commit real passwords to git.
+
+REQUIRED variables:
+
+  DB_HOST=localhost
+  DB_PORT=3306
+  DB_USER=your_hostinger_mysql_user
+  DB_PASSWORD=your_hostinger_mysql_password
+  DB_NAME=your_hostinger_database_name
+  AUTH_URL=https://cryptominehub.in
+  AUTH_SECRET=generate-a-long-random-secret
+  NODE_ENV=production
+
+Notes:
+  - DATABASE_URL is optional. The app auto-builds it from DB_* variables.
+  - If the password contains special characters (@ # % etc.), you do NOT need
+    to manually encode them in DB_PASSWORD. The build script encodes them.
+  - AUTH_URL must exactly match your live domain (with https, no trailing slash).
+    If you use www, set AUTH_URL=https://www.cryptominehub.in instead.
+  - Generate AUTH_SECRET with:
+      openssl rand -base64 32
+    (or any long random string)
+
+OPTIONAL variables (only if you use these features):
+
+  GOOGLE_CLIENT_ID=          (Google sign-in)
+  GOOGLE_CLIENT_SECRET=
+  STRIPE_SECRET_KEY=         (Stripe payments)
+  STRIPE_WEBHOOK_SECRET=
+  NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=
+  RAZORPAY_KEY_ID=           (Razorpay payments, India)
+  RAZORPAY_KEY_SECRET=
+  COINGECKO_API_KEY=         (optional; free tier works without key)
+  UPSTASH_REDIS_REST_URL=    (rate limiting; optional)
+  UPSTASH_REDIS_REST_TOKEN=
+  UPLOADTHING_TOKEN=         (leave empty on Hostinger — uses local disk uploads)
+
+Image uploads on Hostinger use local disk, NOT UploadThing.
+Do not set UPLOADTHING_TOKEN unless you want cloud uploads.
+
+--- 4D. UPLOAD PROJECT TO HOSTINGER ---
+
+Method 1 — Git deploy (if Hostinger supports it):
+  Push code to your repository and connect it in hPanel.
+
+Method 2 — Zip upload:
+  Create a zip of the project with these INCLUDED:
+    - src/
+    - prisma/
+    - data/
+    - public/          (include folder structure; uploaded images may be empty)
+    - scripts/
+    - docs/            (optional but helpful)
+    - package.json
+    - package-lock.json
+    - next.config.ts
+    - tsconfig.json
+    - tailwind.config.ts
+    - postcss.config.mjs
+    - eslint.config.mjs
+    - .env.production.example
+    - DEPLOYMENT.txt
+
+  EXCLUDE from zip (Hostinger will generate these):
+    - node_modules/
+    - .next/
+    - .env                 (secrets — set in Hostinger panel instead)
+    - .env.local
+    - .git/
+
+  Upload and extract on the server, then let Hostinger run npm install + build.
+
+--- 4E. INITIALIZE PRODUCTION DATABASE (RUN ONCE) ---
+
+After the first successful deploy, the database tables must be created and
+seeded. Run these commands against the PRODUCTION database.
+
+Option A — From your local PC (remote MySQL):
+  1. In hPanel → Databases → Remote MySQL → allow your IP address
+  2. Use the remote hostname (e.g. srvXXXX.hstgr.io) in your local .env:
+       DB_HOST=srvXXXX.hstgr.io
+       DB_PORT=3306
+       DB_USER=...
+       DB_PASSWORD=...
+       DB_NAME=...
+  3. Run:
+       npm run db:push
+       npm run db:seed
+       npm run db:import-products
+       npm run db:import-parts
+       npm run db:import-solutions
+
+Option B — Via Hostinger SSH (if available):
+  cd to project folder, ensure production env vars are set, then run the same
+  commands as above.
+
+Option C — One combined command:
+  npm run db:setup
+
+Without these steps, the site may load but show NO products and login may fail.
+
+Verify in phpMyAdmin (hPanel → Databases → Enter phpMyAdmin):
+  Tables like User, Product, Order, etc. should exist.
+
+--- 4F. UPLOAD FOLDER PERMISSIONS ---
+
+Admin and seller image uploads save to public/uploads/ on the server.
+
+Required folders:
+  public/uploads/products/   → Admin product images
+  public/uploads/payment/    → UPI QR code images
+  public/uploads/listings/   → Sell-miner listing photos
+
+After deploy, ensure these folders exist and are writable.
+Via SSH:
+  mkdir -p public/uploads/products public/uploads/payment public/uploads/listings
+  chmod -R 755 public/uploads
+
+Uploaded files are gitignored and persist on the server only.
+
+--- 4G. DOMAIN & SSL ---
+
+  1. Point your domain (cryptominehub.in) to Hostinger nameservers
+  2. Enable free SSL in hPanel (Let's Encrypt)
+  3. Set AUTH_URL to https://cryptominehub.in (must match final URL)
+  4. Redeploy or restart the Node.js app after changing env vars
+
+--------------------------------------------------------------------------------
+5. USEFUL NPM COMMANDS
+--------------------------------------------------------------------------------
+
+Development:
+  npm run dev              Start dev server (http://localhost:3000)
+  npm run lint             Run ESLint
+  npm run typecheck        TypeScript check
+
+Production:
+  npm run build            Production build (Hostinger)
+  npm run start            Start production server (Hostinger)
+
+Database:
+  npm run db:check         Test MySQL connection
+  npm run db:push          Create/update tables from prisma/schema.prisma
+  npm run db:generate      Regenerate Prisma client
+  npm run db:seed          Seed admin user + base data
+  npm run db:setup         Push + seed + import all catalog data
+  npm run db:import-products   Import miners from data/products.json
+  npm run db:import-parts      Import parts/accessories
+  npm run db:import-solutions  Import mining solutions
+
+Admin:
+  npm run create-admin     Create or update admin account
+
+--------------------------------------------------------------------------------
+6. ENVIRONMENT VARIABLE REFERENCE
+--------------------------------------------------------------------------------
+
+Variable                          | Required | Description
+----------------------------------|----------|----------------------------------
+DB_HOST                           | Yes      | MySQL host (localhost on Hostinger)
+DB_PORT                           | Yes      | MySQL port (usually 3306)
+DB_USER                           | Yes      | MySQL username
+DB_PASSWORD                       | Yes      | MySQL password
+DB_NAME                           | Yes      | MySQL database name
+DATABASE_URL                      | No       | Auto-built from DB_* if omitted
+AUTH_URL                          | Yes      | Full site URL (e.g. https://cryptominehub.in)
+AUTH_SECRET                       | Yes      | Random secret for session encryption
+NODE_ENV                          | Yes      | Set to "production" on Hostinger
+GOOGLE_CLIENT_ID                  | No       | Google OAuth login
+GOOGLE_CLIENT_SECRET              | No       | Google OAuth login
+STRIPE_SECRET_KEY                 | No       | Stripe payments
+STRIPE_WEBHOOK_SECRET             | No       | Stripe webhooks
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY| No       | Stripe client key
+RAZORPAY_KEY_ID                   | No       | Razorpay (India)
+RAZORPAY_KEY_SECRET               | No       | Razorpay (India)
+COINGECKO_API_KEY                 | No       | Crypto price API (optional)
+UPLOADTHING_TOKEN                 | No       | Leave empty on Hostinger
+UPSTASH_REDIS_REST_URL            | No       | Rate limiting (optional)
+UPSTASH_REDIS_REST_TOKEN          | No       | Rate limiting (optional)
+SEED_ADMIN_EMAIL                  | No       | Admin email for create-admin / seed
+SEED_ADMIN_PASSWORD               | No       | Admin password for create-admin / seed
+PORT                              | Auto     | Set by Hostinger; do not hardcode
+HOSTNAME                          | Auto     | Defaults to 0.0.0.0 in start script
+
+--------------------------------------------------------------------------------
+7. DEPLOYMENT CHECKLIST
+--------------------------------------------------------------------------------
+
+Before going live:
+  [ ] MySQL database created in hPanel
+  [ ] All required env vars set in Hostinger panel
+  [ ] AUTH_URL matches live domain with https
+  [ ] AUTH_SECRET is a strong random value
+  [ ] Build command: npm run build
+  [ ] Start command: npm run start
+  [ ] Node.js version 20+
+  [ ] SSL certificate enabled for domain
+
+After first deploy:
+  [ ] npm run db:push          (create tables)
+  [ ] npm run db:seed          (admin user)
+  [ ] npm run db:import-products
+  [ ] npm run db:import-parts
+  [ ] npm run db:import-solutions
+  [ ] public/uploads/ folders exist and are writable
+  [ ] Test /login with admin account
+  [ ] Test product pages load
+  [ ] Test contact form submission
+  [ ] Change default admin password
+
+--------------------------------------------------------------------------------
+8. TROUBLESHOOTING
+--------------------------------------------------------------------------------
+
+Problem: Build fails on Hostinger
+  - Check deploy logs in hPanel
+  - Confirm Node.js 20+ is selected
+  - Confirm DB_* env vars are set (needed for prisma generate)
+  - Run npm run build locally to reproduce errors
+
+Problem: Site shows 500 or won't start
+  - Check that .next/BUILD_ID exists (build must succeed first)
+  - Check start logs in hPanel
+  - Verify AUTH_SECRET and AUTH_URL are set
+
+Problem: Can't connect to database
+  - On Hostinger server: DB_HOST should be "localhost"
+  - From local PC to remote DB: use srvXXXX.hstgr.io and enable Remote MySQL
+  - Verify DB_USER, DB_PASSWORD, DB_NAME in hPanel match env vars exactly
+  - Check user has privileges on the database
+
+Problem: Password has @ or special characters
+  - Set DB_PASSWORD with the raw password (e.g. MyPass@123)
+  - The app auto-encodes it when building DATABASE_URL
+  - If connection still fails, set DATABASE_URL manually with URL-encoded password:
+      @  →  %40
+      #  →  %23
+      %  →  %25
+
+Problem: Site loads but no products
+  - Database tables may be empty
+  - Run import scripts (see section 4E)
+
+Problem: Login doesn't work
+  - Run npm run db:seed or npm run create-admin
+  - AUTH_URL must match the URL in the browser exactly
+  - Use email + password at /login (not Google unless OAuth is configured)
+
+Problem: Image upload fails
+  - Ensure public/uploads/ subfolders exist
+  - chmod -R 755 public/uploads
+  - Do not set UPLOADTHING_TOKEN on Hostinger
+
+Problem: Local build fails with EPERM on Windows
+  - Prisma query engine file may be locked
+  - Close other Node processes, restart IDE, retry
+  - This is a local Windows issue, not a Hostinger issue
+
+--------------------------------------------------------------------------------
+9. SECURITY NOTES
+--------------------------------------------------------------------------------
+
+  - NEVER commit .env to git (it is gitignored)
+  - Store production secrets only in Hostinger environment variables
+  - Change the default admin password immediately after first deploy
+  - Rotate DB password and AUTH_SECRET if they were ever shared publicly
+  - Keep Node.js and npm dependencies updated periodically
+
+--------------------------------------------------------------------------------
+10. UPDATING THE LIVE SITE
+--------------------------------------------------------------------------------
+
+To deploy code changes:
+
+  1. Test locally: npm run dev
+  2. Optional: npm run typecheck && npm run lint
+  3. Upload new code (git push or new zip)
+  4. Hostinger runs npm install + npm run build automatically
+  5. App restarts with npm run start
+
+If you changed prisma/schema.prisma:
+  Run npm run db:push against production database after deploy.
+
+If you only changed frontend/content (no schema changes):
+  Redeploy is enough; no database commands needed.
+
+## Guide pages (important)
+
+Each guide has TWO parts that must be uploaded together:
+
+1. Route file: `src/app/guides/<slug>/page.tsx`
+2. Content file: `src/features/guides/<slug>-page.tsx` (and FAQ if any)
+
+Required guide folders under `src/app/guides/`:
+- crypto-mining-for-beginners
+- buy-asic-miners-in-india
+- asic-miner-cooling-guide
+- mining-room-ventilation
+- mining-power-supply-guide
+- asic-miner-maintenance
+- asic-miner-profitability-guide
+- common-asic-miner-errors
+- mining-farm-cost-india
+- import-asic-miners-india
+
+Also include: `src/lib/data.ts` (guide list) and `src/lib/guides.ts`
+
+If a guide shows a plain white placeholder page on production (title + date only)
+but looks correct on localhost, the dedicated route folder was NOT deployed.
+Re-upload the full project zip and run `npm run build` again on Hostinger.
+
+Guide order on /guides comes from `src/lib/data.ts` — edit dates/slugs there.
+
+
+  Hostinger help : https://support.hostinger.com
+  Next.js docs   : https://nextjs.org/docs
+  Prisma docs    : https://www.prisma.io/docs
+  Project DB doc : docs/DATABASE.md (in this repo)
+
+================================================================================
+  END OF DEPLOYMENT GUIDE
+================================================================================

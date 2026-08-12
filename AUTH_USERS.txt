@@ -1,0 +1,161 @@
+================================================================================
+  CRYPTOMINEHUB — LOGIN & SIGN UP (USER ROLES)
+================================================================================
+
+This project has 3 account types. All use the same login page (/login).
+Admins are created manually — they cannot self-register.
+
+--------------------------------------------------------------------------------
+USER ROLES TABLE
+--------------------------------------------------------------------------------
+
++--------+------------------+--------------------------------+---------------------------+
+| #      | Role             | Sign up at                     | Main actions              |
++--------+------------------+--------------------------------+---------------------------+
+| 1      | ADMIN            | npm run create-admin           | Manage site, approve      |
+|        |                  | (not public register)          | listings, orders, miners  |
++--------+------------------+--------------------------------+---------------------------+
+| 2      | BUYER (USER)     | /register → choose "Buyer"     | Add to cart, Buy Now,     |
+|        |                  |                                | checkout, view orders     |
++--------+------------------+--------------------------------+---------------------------+
+| 3      | SELLER           | /register → choose "Seller"    | List used miner with full |
+|        |                  | or upgrade from buyer account  | details → used marketplace|
++--------+------------------+--------------------------------+---------------------------+
+
+--------------------------------------------------------------------------------
+1. ADMIN
+--------------------------------------------------------------------------------
+
+How to create:
+  npm run create-admin
+
+  Or with custom credentials:
+  SEED_ADMIN_EMAIL=admin@example.com SEED_ADMIN_PASSWORD=YourPass npm run create-admin
+
+Login:
+  URL:    https://cryptominehub.in/login
+  Then:   https://cryptominehub.in/admin
+
+Default seed (after db:seed):
+  Email:    admin@cryptominehub.com
+  Password: ChangeMe123!
+
+Protected routes:
+  /admin/*          (middleware + requireAdmin on APIs)
+
+--------------------------------------------------------------------------------
+2. BUYER (USER)
+--------------------------------------------------------------------------------
+
+Mock test account (after npm run create-mock-users or db:seed):
+  Email:    buyer@cryptominehub.com
+  Password: Buyer123!
+  Name:     Rajesh Kumar
+  Phone:    +91 98765 43210
+  Company:  Kumar Mining Ops
+
+Sign up:
+  /register  →  Account type: "Buyer"
+
+Login:
+  /login
+
+Shopping flow:
+  1. Browse products (/buy-asic-miners, /miner/[slug], etc.)
+  2. Add to cart OR click "Buy now"
+  3. If not signed in → prompted to Sign in or Create account
+  4. After login → redirected back to /checkout
+  5. Enter shipping details → Place order
+  6. Pay via UPI/bank (manual payment instructions on order page)
+
+Key URLs:
+  Cart:      opens from header cart icon
+  Checkout:  /checkout
+  Orders:    /orders/[id]
+
+Auth callback:
+  /login?callbackUrl=/checkout
+  /register?callbackUrl=/checkout&role=USER
+
+--------------------------------------------------------------------------------
+3. SELLER
+--------------------------------------------------------------------------------
+
+Mock test account (after npm run create-mock-users or db:seed):
+  Email:    seller@cryptominehub.com
+  Password: Seller123!
+  Name:     Priya Sharma
+  Phone:    +91 91234 56789
+  Company:  Sharma ASIC Trading
+
+Sign up:
+  /register?role=SELLER
+  Or choose "Seller (list used miners)" on register form
+
+  Existing buyer can upgrade:
+  /seller/list → "Become a seller" button
+
+Login:
+  /login?callbackUrl=/seller/list
+
+Selling flow:
+  1. Go to /sell-asic-miner-india or /seller/list
+  2. Sign in or create seller account
+  3. Complete 3-step listing form:
+       Step 1 — Miner model, quantity, condition, price
+       Step 2 — Hashboard, PSU, runtime status
+       Step 3 — Photos upload
+  4. Submit → listing saved as PENDING (isApproved = false)
+  5. Admin approves in /admin/listings
+  6. Approved listing appears on /used-asic-miners
+
+Key URLs:
+  Sell page:     /sell-asic-miner-india
+  List form:     /seller/list
+  Dashboard:     /seller
+
+Protected routes:
+  /seller/*         (middleware: SELLER or ADMIN role)
+  POST /api/listings (requires SELLER or ADMIN)
+
+Note: Quick evaluation form on sell page (no login) sends an inquiry only.
+      Marketplace listing requires seller account + full form.
+
+--------------------------------------------------------------------------------
+DATABASE TABLE (Prisma User model)
+--------------------------------------------------------------------------------
+
+Table: User
+  id            String    Primary key
+  name          String?
+  email         String    Unique
+  passwordHash  String?
+  role          Role      USER | SELLER | ADMIN
+  phone         String?
+  company       String?
+
+Related tables:
+  Listing  — seller's used miner listings (userId → User)
+  Order    — buyer orders (userId → User)
+
+--------------------------------------------------------------------------------
+ENVIRONMENT (production)
+--------------------------------------------------------------------------------
+
+  AUTH_URL=https://cryptominehub.in
+  AUTH_SECRET=<long-random-secret>
+
+Optional Google login:
+  GOOGLE_CLIENT_ID=
+  GOOGLE_CLIENT_SECRET=
+
+--------------------------------------------------------------------------------
+QUICK COMMANDS
+--------------------------------------------------------------------------------
+
+  npm run create-admin     Create / update admin user
+  npm run create-mock-users Create / update mock buyer & seller
+  npm run db:seed          Seed admin + mock users + sample data
+  npm run dev              Local development
+
+================================================================================

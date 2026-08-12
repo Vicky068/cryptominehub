@@ -1,0 +1,54 @@
+{
+  "description": "CryptoMineHub catalog JSON shaped to Prisma tables",
+  "tables": {
+    "Product": "products.json (also split: products.miners.json, products.parts.json, products.solutions.json)",
+    "MinerSpec": "nested under Product.minerSpec",
+    "MiningSolution": "mining-solutions.json"
+  },
+  "enums": {
+    "ProductType": [
+      "MINER",
+      "ACCESSORY",
+      "PART",
+      "SOLUTION"
+    ],
+    "ProductCategory": [
+      "MINER",
+      "USED_MINER",
+      "CABLE",
+      "PSU",
+      "FAN",
+      "CONTROL_BOARD",
+      "HASHBOARD",
+      "HYDRO_PART",
+      "ACCESSORY",
+      "MINING_SOLUTION"
+    ],
+    "ProductStockStatus": [
+      "IN_STOCK",
+      "OUT_OF_STOCK",
+      "PREORDER"
+    ],
+    "CoolingType": [
+      "AIR",
+      "HYDRO",
+      "IMMERSION"
+    ],
+    "SolutionType": [
+      "HYDRO_COOLING",
+      "IMMERSION_COOLING",
+      "AIR_COOLING",
+      "POWER_GENERATION"
+    ]
+  },
+  "counts": {
+    "products": 791,
+    "miners": 578,
+    "parts": 126,
+    "accessories": 121,
+    "solutionProducts": 71,
+    "miningSolutions": 71,
+    "mergedCatalog": "data/merged-products.json (meta + products[])",
+    "staticImages": "public/images/ (site, marketing, brands, parts, solutions, _manifests)"
+  }
+}

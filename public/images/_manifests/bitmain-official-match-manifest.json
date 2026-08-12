@@ -1,0 +1,504 @@
+[
+  {
+    "sku": "Antminer S21j XP Hyd",
+    "name": "Bitmain Antminer S21j XP Hyd 495Th/s 5940W Bitcoin Miner Hydro Cooling",
+    "match": "S21j XP Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2026/02/11/18/2ba9727a-cd98-47eb-8dd1-9b4381ffd778.png",
+    "score": 886,
+    "local": "/images/brands/bitmain/official/Antminer-S21j-XP-Hyd.png"
+  },
+  {
+    "sku": "Antminer S23e Hyd 2U",
+    "name": "Bitmain Antminer S23e Hydro 2U 865Th/s 8650W Bitcoin Miner Hydro Cooling",
+    "match": "S23e U2H",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2026/01/01/08/636d6dee-9adb-4048-b38b-5fa7b0c913e2.png",
+    "score": 296,
+    "local": "/images/brands/bitmain/official/Antminer-S23e-Hyd-2U.png"
+  },
+  {
+    "sku": "Antminer X9",
+    "name": "Bitmain Antminer X9 XMR Miner",
+    "match": "X9",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2025/10/01/15/34a89bc2-feb6-4b27-92b7-395cf5791e17.png",
+    "score": 686,
+    "local": "/images/brands/bitmain/official/Antminer-X9.png"
+  },
+  {
+    "sku": "Antminer L11 Hyd 2U",
+    "name": "Bitmain Antminer L11 Hyd 2U 35Gh/s 5775W Dogecoin Miner",
+    "match": "L11",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2025/10/01/15/34a89bc2-feb6-4b27-92b7-395cf5791e17.png",
+    "score": 124,
+    "local": "/images/brands/bitmain/official/Antminer-L11-Hyd-2U.png"
+  },
+  {
+    "sku": "Bitmain Antminer L9 Hyd 2U",
+    "name": "Bitmain Antminer L9 Hyd 2U 27Gh/s 5670W Dogecoin Miner",
+    "match": "L9",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/06/04/14/970be6c0-953e-461d-8dc3-6d9f635c0855.jpg",
+    "score": 97,
+    "local": "/images/brands/bitmain/official/Bitmain-Antminer-L9-Hyd-2U.jpg"
+  },
+  {
+    "sku": "Antminer L11 Hyd 6U",
+    "name": "Bitmain Antminer L11 Hyd 6U 33Gh/s 5676W Dogecoin Miner",
+    "match": "L11",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2025/10/01/15/34a89bc2-feb6-4b27-92b7-395cf5791e17.png",
+    "score": 255,
+    "local": "/images/brands/bitmain/official/Antminer-L11-Hyd-6U.png"
+  },
+  {
+    "sku": "Antminer L11 Pro",
+    "name": "Bitmain Antminer L11 Pro 21Gh/s 3612W Dogecoin Litecoin Bells Miner",
+    "match": "L11",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2025/10/01/15/34a89bc2-feb6-4b27-92b7-395cf5791e17.png",
+    "score": 153,
+    "local": "/images/brands/bitmain/official/Antminer-L11-Pro.png"
+  },
+  {
+    "sku": "Antminer L11",
+    "name": "Bitmain Antminer L11 20Gh/s 3680W Dogecoin Litecoin Bells Miner",
+    "match": "L11",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2025/10/01/15/34a89bc2-feb6-4b27-92b7-395cf5791e17.png",
+    "score": 778,
+    "local": "/images/brands/bitmain/official/Antminer-L11.png"
+  },
+  {
+    "sku": "Antminer S23 Hyd 3U",
+    "name": "Bitmain Antminer S23 Hyd 3U U3S23Hyd Bitcoin Miner",
+    "match": "S23 Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2026/04/16/18/d437f47a-d369-4d36-8871-dee6065c1bfb.png",
+    "score": 478,
+    "local": "/images/brands/bitmain/official/Antminer-S23-Hyd-3U.png"
+  },
+  {
+    "sku": "Antminer S23 Immersion",
+    "name": "Bitmain Antminer S23 Immersion 442Th/s 5304W Bitcoin Miner Immersion Cooling",
+    "match": "S23",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2026/04/24/11/b9357e9e-7e7f-4e7c-99ba-fe292c9603c2.png",
+    "score": 660,
+    "local": "/images/brands/bitmain/official/Antminer-S23-Immersion.png"
+  },
+  {
+    "sku": "Antminer S23",
+    "name": "Bitmain Antminer S23 296T 318T 3498W Bitcoin Miner",
+    "match": "S23",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2026/04/24/11/b9357e9e-7e7f-4e7c-99ba-fe292c9603c2.png",
+    "score": 840,
+    "local": "/images/brands/bitmain/official/Antminer-S23.png"
+  },
+  {
+    "sku": "Antminer S23 Hyd",
+    "name": "Bitmain Antminer S23 Hyd 580Th/s 5510W Bitcoin Miner Hydro Cooling",
+    "match": "S23 Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2026/04/16/18/d437f47a-d369-4d36-8871-dee6065c1bfb.png",
+    "score": 874,
+    "local": "/images/brands/bitmain/official/Antminer-S23-Hyd.png"
+  },
+  {
+    "sku": "Antminer KS7",
+    "name": "Bitmain Antminer KS7 40Th/s 3080W Kaspa Miner",
+    "match": "KS7",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/02/25/17/61df2718-38bc-47bc-8e42-ad1f30691558.jpg",
+    "score": 809,
+    "local": "/images/brands/bitmain/official/Antminer-KS7.jpg"
+  },
+  {
+    "sku": "Antminer S21e Hydro",
+    "name": "Bitmain Antminer S21e Hydro 288Th/s 310Th/s 322Th/s 17J/T Bitcoin Miner Hydro Cooling",
+    "match": "S21e Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2025/04/16/16/547a1d9e-4ed3-4e82-b175-e410ca3a6e03.png",
+    "score": 558,
+    "local": "/images/brands/bitmain/official/Antminer-S21e-Hydro.png"
+  },
+  {
+    "sku": "Antminer L9",
+    "name": "Bitmain Antminer L9 Dogecoin miner",
+    "match": "L9",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/06/04/14/970be6c0-953e-461d-8dc3-6d9f635c0855.jpg",
+    "score": 646,
+    "local": "/images/brands/bitmain/official/Antminer-L9.jpg"
+  },
+  {
+    "sku": "Antminer S21 XP+ Hyd",
+    "name": "Bitmain Antminer S21 XP+ Hyd 500Th/s 5500W Bitcoin Miner Hydro Cooling",
+    "match": "S21 XP",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/06/28/13/4c2af89a-8fec-42b1-9ff1-905375e027ee.jpg",
+    "score": 656,
+    "local": "/images/brands/bitmain/official/Antminer-S21-XP+-Hyd.jpg"
+  },
+  {
+    "sku": "Antminer S21+ Hydro",
+    "name": "Bitmain Antminer S21+ Hydro 319T 338T 358T 395T 15J/T Bitcoin Miner Hydro Cooling",
+    "match": "S21",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/09/27/14/c9685fac-d3b9-478c-9922-6c390f45bd5f.jpg",
+    "score": 644,
+    "local": "/images/brands/bitmain/official/Antminer-S21+-Hydro.jpg"
+  },
+  {
+    "sku": "Antminer S19 XP+ Hyd",
+    "name": "Bitmain Antminer S19 XP+ Hyd 279Th/s 293Th/s 5567W Bitcoin Miner Hydro Cooling",
+    "match": "S19 XP+ Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/10/23/13/6751c7e0-81d4-4129-a6c1-7f7fe48a5f0c.jpg",
+    "score": 610,
+    "local": "/images/brands/bitmain/official/Antminer-S19-XP+-Hyd.jpg"
+  },
+  {
+    "sku": "Antminer S19 XP Hyd.",
+    "name": "Bitmain Anminer S19 XP Hyd. 257T 5345W SHA-256 Bitcoin Miner",
+    "match": "S19 XP Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/08/18/11/9a7adec5-373c-45f4-b476-09a3977f2b7b.jpg",
+    "score": 882,
+    "local": "/images/brands/bitmain/official/Antminer-S19-XP-Hyd..jpg"
+  },
+  {
+    "sku": "Antminer S19 Pro Hyd.",
+    "name": "Bitmain Antminer S19 Pro Hyd. 170T 177T 184T 5428W BTC BCH BSV Bitcoin Miner Hydro-cooling Mining Machine",
+    "match": "S19 Pro+ Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/02/11/23/06d718f3-66d7-4194-ac15-665ea7e9d3af.png",
+    "score": 134,
+    "local": "/images/brands/bitmain/official/Antminer-S19-Pro-Hyd..png"
+  },
+  {
+    "sku": "Antminer E11",
+    "name": "Bitmain Antminer E11 9Gh/s 9.5Gh/s Ethereum Classic Miner",
+    "match": "E11",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2025/01/20/19/47b5d0b3-d3d2-473e-8382-f2129314b96e.jpg",
+    "score": 806,
+    "local": "/images/brands/bitmain/official/Antminer-E11.jpg"
+  },
+  {
+    "sku": "Antminer S21 Imm.",
+    "name": "Bitmain Antminer S21 Immersion 215Th/s 301Th/s 16J/T Bitcoin Miner",
+    "match": "S21 Imm.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/07/24/11/12d291d8-15b6-42e8-901a-6a2e5bc58203.jpg",
+    "score": 710,
+    "local": "/images/brands/bitmain/official/Antminer-S21-Imm..jpg"
+  },
+  {
+    "sku": "Antminer S19 XP Hyd 3U",
+    "name": "Bitmain Antminer S19 XP Hyd 3U U3S19XPH 502T 512T 10600W Bitcoin Miner",
+    "match": "S19 XP Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/08/18/11/9a7adec5-373c-45f4-b476-09a3977f2b7b.jpg",
+    "score": 326,
+    "local": "/images/brands/bitmain/official/Antminer-S19-XP-Hyd-3U.jpg"
+  },
+  {
+    "sku": "Antminer S21e XP Hyd",
+    "name": "Bitmain Antminer S21e XP Hyd 430Th 5590WW Bitcoin Miner Hydro Cooling",
+    "match": "S21e XP Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/09/27/13/933f5e4b-1e3c-4d8d-ae28-34e59f3504be.jpg",
+    "score": 886,
+    "local": "/images/brands/bitmain/official/Antminer-S21e-XP-Hyd.jpg"
+  },
+  {
+    "sku": "Antminer S21++",
+    "name": "Bitmain Antminer S21++ 235T Bitcoin Miner",
+    "match": "S21",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/09/27/14/c9685fac-d3b9-478c-9922-6c390f45bd5f.jpg",
+    "score": 656,
+    "local": "/images/brands/bitmain/official/Antminer-S21++.jpg"
+  },
+  {
+    "sku": "Antminer T21",
+    "name": "Bitmain Antminer T21 190TH/s 3610W Bitcoin Miner",
+    "match": "T21",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/01/04/10/5620b2c2-0b4b-41f1-9d65-58c3aa5b7e16.jpg",
+    "score": 844,
+    "local": "/images/brands/bitmain/official/Antminer-T21.jpg"
+  },
+  {
+    "sku": "Antminer S21e XP Hyd 3U",
+    "name": "Bitmain Antminer S21e XP Hyd 3U (U3S21EXPH) 860Th/s 11180W Bitcoin Miner Hydro Cooling",
+    "match": "S21e XP Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/09/27/13/933f5e4b-1e3c-4d8d-ae28-34e59f3504be.jpg",
+    "score": 558,
+    "local": "/images/brands/bitmain/official/Antminer-S21e-XP-Hyd-3U.jpg"
+  },
+  {
+    "sku": "Antminer S19 Pro++",
+    "name": "Bitmain Antminer S19 Pro++ Bitcoin Miner",
+    "match": "S19 Pro+ Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/02/11/23/06d718f3-66d7-4194-ac15-665ea7e9d3af.png",
+    "score": 394,
+    "local": "/images/brands/bitmain/official/Antminer-S19-Pro++.png"
+  },
+  {
+    "sku": "Antminer AL1 Pro",
+    "name": "Bitmain Antminer AL1 Pro 16.6Th/s 3730W Alephium Miner ALPH Mining",
+    "match": "AL1",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/07/20/13/3a5f6233-64a5-409d-b6c6-f87dc3333162.jpg",
+    "score": 153,
+    "local": "/images/brands/bitmain/official/Antminer-AL1-Pro.jpg"
+  },
+  {
+    "sku": "Antminer AL1",
+    "name": "Bitmain Antminer AL1 15.6TH/s 16.6TH/s 3510W Alephium Miner ALPH Mining",
+    "match": "AL1",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/07/20/13/3a5f6233-64a5-409d-b6c6-f87dc3333162.jpg",
+    "score": 793,
+    "local": "/images/brands/bitmain/official/Antminer-AL1.jpg"
+  },
+  {
+    "sku": "Antminer DR7",
+    "name": "Bitmain Antminer DR7 127Th/s 2730W SCP Miner Crypto Mining",
+    "match": "DR7",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/06/25/15/dad26244-68b9-4056-a394-33ef308f374b.png",
+    "score": 667,
+    "local": "/images/brands/bitmain/official/Antminer-DR7.png"
+  },
+  {
+    "sku": "Antminer S21 XP Hydro",
+    "name": "Bitmain Antminer S21 XP Hydro 473Th/s 5670W BTC Mining",
+    "match": "S21 XP Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/09/27/13/933f5e4b-1e3c-4d8d-ae28-34e59f3504be.jpg",
+    "score": 726,
+    "local": "/images/brands/bitmain/official/Antminer-S21-XP-Hydro.jpg"
+  },
+  {
+    "sku": "Antminer S21 XP",
+    "name": "Bitmain Antminer S21 XP 270T 3650W Bitcoin Miner",
+    "match": "S21 XP",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/06/28/13/4c2af89a-8fec-42b1-9ff1-905375e027ee.jpg",
+    "score": 1028,
+    "local": "/images/brands/bitmain/official/Antminer-S21-XP.jpg"
+  },
+  {
+    "sku": "Antminer S21 XP IMM",
+    "name": "Bitmain Antminer S21 XP IMM 300Th/s 4050W Immersion Bitcoin Miner",
+    "match": "S21 XP Imm.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/07/24/11/12d291d8-15b6-42e8-901a-6a2e5bc58203.jpg",
+    "score": 1038,
+    "local": "/images/brands/bitmain/official/Antminer-S21-XP-IMM.jpg"
+  },
+  {
+    "sku": "Antminer S19e XP Hyd",
+    "name": "Bitmain Antminer S19e XP Hydro 251Th/s 5522W Bitcoin Miner",
+    "match": "S19e XP Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/08/18/11/9a7adec5-373c-45f4-b476-09a3977f2b7b.jpg",
+    "score": 898,
+    "local": "/images/brands/bitmain/official/Antminer-S19e-XP-Hyd.jpg"
+  },
+  {
+    "sku": "Antminer E9 Pro",
+    "name": "Bitmain Antminer E9 Pro 3380M 3480M 3580M 3680M 3780M 2200W ETC Miner",
+    "match": "E9 Pro",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/02/02/14/b137db35-de3a-49ee-b33a-92292be618a8.jpg",
+    "score": 684,
+    "local": "/images/brands/bitmain/official/Antminer-E9-Pro.jpg"
+  },
+  {
+    "sku": "Antminer S21 Pro+",
+    "name": "Bitmain Antminer S21 Pro+ 234T 3510W Bitcoin Miner",
+    "match": "S21 Pro",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/06/26/16/f5e9564a-3815-4345-be61-219e5f78cfcc.jpg",
+    "score": 720,
+    "local": "/images/brands/bitmain/official/Antminer-S21-Pro+.jpg"
+  },
+  {
+    "sku": "Antminer T19 Pro Hydro",
+    "name": "Bitmain Antminer T19 Pro Hydro 235Th 5170W Bitcoin Miner BTC BCH Mining",
+    "match": null,
+    "score": 10
+  },
+  {
+    "sku": "Antminer KS5 Pro",
+    "name": "Bitmain Antminer KS5 Pro 21T 3150W Kaspa Miner KAS Coin",
+    "match": "KS5",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/02/25/17/61df2718-38bc-47bc-8e42-ad1f30691558.jpg",
+    "score": 534,
+    "local": "/images/brands/bitmain/official/Antminer-KS5-Pro.jpg"
+  },
+  {
+    "sku": "Antminer KS5",
+    "name": "Bitmain Antminer KS5 20T 3000W Kaspa Miner Asic Mining KAS Coin",
+    "match": "KS5",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/02/25/17/61df2718-38bc-47bc-8e42-ad1f30691558.jpg",
+    "score": 803,
+    "local": "/images/brands/bitmain/official/Antminer-KS5.jpg"
+  },
+  {
+    "sku": "Antminer S19 Pro+ Hyd.",
+    "name": "Bitmain Antminer S19 Pro+ Hyd.177T 184T 191T 198T 5445W  Bitcoin Miner Hydro Cooling",
+    "match": "S19 Pro+ Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/02/11/23/06d718f3-66d7-4194-ac15-665ea7e9d3af.png",
+    "score": 542,
+    "local": "/images/brands/bitmain/official/Antminer-S19-Pro+-Hyd..png"
+  },
+  {
+    "sku": "Antminer S21 Hyd",
+    "name": "Bitmain Antminer S21 Hyd 302T 319T 335T 5360W Bitcoin Miner Hydro Cooling",
+    "match": "S21 Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/09/27/13/933f5e4b-1e3c-4d8d-ae28-34e59f3504be.jpg",
+    "score": 866,
+    "local": "/images/brands/bitmain/official/Antminer-S21-Hyd.jpg"
+  },
+  {
+    "sku": "Antminer S21",
+    "name": "Bitmain Antminer S21 151T 175T 188T 195T 200T 17.5J/T Bitcoin Miner",
+    "match": "S21",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/09/27/14/c9685fac-d3b9-478c-9922-6c390f45bd5f.jpg",
+    "score": 836,
+    "local": "/images/brands/bitmain/official/Antminer-S21.jpg"
+  },
+  {
+    "sku": "Antminer X5",
+    "name": "Bitmain Antminer X5 212Kh/s 1350W XMR Miner",
+    "match": "X5",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/08/28/14/2a70f112-d3a1-4ffa-b724-98ba57139420.jpg",
+    "score": 796,
+    "local": "/images/brands/bitmain/official/Antminer-X5.jpg"
+  },
+  {
+    "sku": "Antminer S19j XP",
+    "name": "Bitmain Anminer S19j XP 151T 3247W Bitcoin Miner BTC Mining",
+    "match": "S19j XP",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/08/03/22/c17af66b-1048-4853-a7e1-fc479143d0eb.jpg",
+    "score": 1016,
+    "local": "/images/brands/bitmain/official/Antminer-S19j-XP.jpg"
+  },
+  {
+    "sku": "Antminer Z15 Pro",
+    "name": "Bitmain Antminer Z15 Pro 840ksol/s 2560W Zcash Miner",
+    "match": "Z15 Pro",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/05/24/16/af0613af-c900-4dd5-8c94-eef9ea3795ae.jpg",
+    "score": 815,
+    "local": "/images/brands/bitmain/official/Antminer-Z15-Pro.jpg"
+  },
+  {
+    "sku": "Antminer S19k Pro",
+    "name": "Bitmain Antminer S19k Pro 105T 110T 115T 120T 23J/Th Bitcoin Miner",
+    "match": null,
+    "score": 0
+  },
+  {
+    "sku": "Antminer KS3",
+    "name": "Bitmain Antminer KS3 7.3T 8.2T 8.5T 8.8T 9.4T 3500W Kaspa Miner",
+    "match": null,
+    "score": 0
+  },
+  {
+    "sku": "Antminer D9",
+    "name": "Bitmain Antminer D9 1.77Th/s 2389W DASH Miner",
+    "match": "D9",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/02/08/16/e1d559f3-7346-4730-a72f-fc836325a74b.jpg",
+    "score": 645,
+    "local": "/images/brands/bitmain/official/Antminer-D9.jpg"
+  },
+  {
+    "sku": "Antminer S19j Pro+",
+    "name": "Bitmain Antminer S19j Pro+ 117T 120T 3355W Bitcoin Miner",
+    "match": null,
+    "score": 0
+  },
+  {
+    "sku": "Antminer HS3",
+    "name": "Bitmain Antminer HS3 8.55T 9T 2079W Handshake HNS Miner",
+    "match": "HS3",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/04/03/20/e27fa015-cb0b-475b-944d-cd0fe007d26f.png",
+    "score": 676,
+    "local": "/images/brands/bitmain/official/Antminer-HS3.png"
+  },
+  {
+    "sku": "Antminer K7",
+    "name": "Bitmain Antminer K7 58T 60.5T 63.5T 66T CKB Miner",
+    "match": "K7",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/04/03/20/e27fa015-cb0b-475b-944d-cd0fe007d26f.png",
+    "score": 656,
+    "local": "/images/brands/bitmain/official/Antminer-K7.png"
+  },
+  {
+    "sku": "Antminer S19 Hyd.",
+    "name": "Bitmain Antminer S19 Hyd. 132T ~ 158T 34.5J/T BTC Hydro cooling Miner",
+    "match": "S19 XP+ Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/10/23/13/6751c7e0-81d4-4129-a6c1-7f7fe48a5f0c.jpg",
+    "score": 44,
+    "local": "/images/brands/bitmain/official/Antminer-S19-Hyd..jpg"
+  },
+  {
+    "sku": "Antminer KA3",
+    "name": "Bitmain Antminer KA3 173T 166T 3287W Kadena Miner KDA Mining",
+    "match": "KA3",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/04/03/20/e27fa015-cb0b-475b-944d-cd0fe007d26f.png",
+    "score": 664,
+    "local": "/images/brands/bitmain/official/Antminer-KA3.png"
+  },
+  {
+    "sku": "Used Antminer S19",
+    "name": "Used Bitmain Antminer S19 82 86 90T 95T Bitcoin Miner",
+    "match": "S19j XP",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/08/03/22/c17af66b-1048-4853-a7e1-fc479143d0eb.jpg",
+    "score": 120,
+    "local": "/images/brands/bitmain/official/Used-Antminer-S19.jpg"
+  },
+  {
+    "sku": "Antminer S19 Pro",
+    "name": "Antminer S19 Pro 84T 88T 92T 3250W  Wholesale Cheap Price Bitcoin Miners",
+    "match": "S19 Pro+ Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/02/11/23/06d718f3-66d7-4194-ac15-665ea7e9d3af.png",
+    "score": 490,
+    "local": "/images/brands/bitmain/official/Antminer-S19-Pro.png"
+  },
+  {
+    "sku": "Antminer S19J Pro",
+    "name": "Bitmain Antminer S19J Pro 96 100 104T Bitcoin Mining Machine",
+    "match": null,
+    "score": 0
+  },
+  {
+    "sku": "Used Antminer S19j Pro",
+    "name": "Used Antminer S19j Pro 96T/100T/104T 3068W Sha-256 Algorithm Bitcoin Miners",
+    "match": null,
+    "score": 0
+  },
+  {
+    "sku": "Antminer T19",
+    "name": "Bitmain Antminer T19 84 88Th/s 3150W Bitcoin Miner",
+    "match": null,
+    "score": 12
+  },
+  {
+    "sku": "Antminer E9",
+    "name": "Bitmain Antminer E9 2.4Gh/s 1920W EtHash algorithm ETC Miner",
+    "match": "E9 Pro",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/02/02/14/b137db35-de3a-49ee-b33a-92292be618a8.jpg",
+    "score": 116,
+    "local": "/images/brands/bitmain/official/Antminer-E9.jpg"
+  },
+  {
+    "sku": "Antminer Z15",
+    "name": "Bitmain Antminer Z15 420K 1510W Equihash Algorithm Zcash Miner",
+    "match": "Z15 Pro",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2023/05/24/16/af0613af-c900-4dd5-8c94-eef9ea3795ae.jpg",
+    "score": 140,
+    "local": "/images/brands/bitmain/official/Antminer-Z15.jpg"
+  },
+  {
+    "sku": "Antminer D7",
+    "name": "Used Bitmain Antminer D7 1157G 3148W Dash Mining Hardware",
+    "match": null,
+    "score": 0
+  },
+  {
+    "sku": "Antminer L7",
+    "name": "Bitmain Antminer L7 8550 8300 8800 9050 9300 9500M Litecoin Dogecoin Bells Miner",
+    "match": "L7",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2022/08/18/11/86312f5f-bf46-43e2-8867-ee68fe210671.jpg",
+    "score": 625,
+    "local": "/images/brands/bitmain/official/Antminer-L7.jpg"
+  },
+  {
+    "sku": "Antminer S19 XP",
+    "name": "Bitmain Antminer S19 XP 102T 110T 119T 127T 134T 141T 21.5j/Th Bitcoin Miner",
+    "match": "S19 XP+ Hyd.",
+    "officialUrl": "https://assets-www.bitmain.com.cn/shop-image-storage-s3/product/2024/10/23/13/6751c7e0-81d4-4129-a6c1-7f7fe48a5f0c.jpg",
+    "score": 480,
+    "local": "/images/brands/bitmain/official/Antminer-S19-XP.jpg"
+  },
+  {
+    "sku": "Used Antminer S19i",
+    "name": "Used Antminer S19i 88.5T 3250W Bitcoin Miner Crypto Mining Hardware",
+    "match": null,
+    "score": 0
+  }
+]
